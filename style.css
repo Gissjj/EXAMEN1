@@ -1,0 +1,15 @@
+* {
+    zoom: 100%;
+    margin: 78px;
+    padding: 98px;
+    box-sizing: border-box;
+}
+
+.hero {
+  background-image: url('imagenes/21_proy_cafeterias_otros.jpg'); 
+  background-repeat: no-repeat; 
+  background-position: center; 
+  background-size: 300px; 
+  height: 400px;
+}
+
